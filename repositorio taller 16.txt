@@ -1,0 +1,25 @@
+# Mi Proyecto
+
+## Descripción
+
+Este repositorio contiene el desarrollo de un proyecto académico de Ingeniería de Software.
+
+## Objetivo
+
+Aplicar los conocimientos adquiridos durante la asignatura mediante la creación y organización de un proyecto utilizando Git y GitHub.
+
+## Tecnologías utilizadas
+
+* Git
+* GitHub
+* Visual Studio Code
+* Python
+
+## Integrantes
+
+* Nancy Gabriela Solorzano Llerena
+* Lilibeth Sosa
+
+## Estado del proyecto
+
+En desarrollo.
